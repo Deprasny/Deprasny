@@ -36,9 +36,9 @@ stack:     TypeScript · React · Next.js · Node · Supabase · AWS
 ### 📈 Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deprasny/Deprasny/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deprasny/Deprasny/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Deprasny/Deprasny/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deprasny/Deprasny/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deprasny/Deprasny/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Deprasny/Deprasny/output/pacman-contribution-graph.svg" />
 </picture>
 
 ### 📫 Contact
