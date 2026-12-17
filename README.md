@@ -35,6 +35,13 @@ stack:     TypeScript · React · Next.js · Node · Supabase · AWS
 
 ### 📈 Activity
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img height="170" alt="Top languages" src="./profile/top-langs-light.svg" />
+  </picture>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deprasny/Deprasny/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deprasny/Deprasny/output/pacman-contribution-graph.svg" />
